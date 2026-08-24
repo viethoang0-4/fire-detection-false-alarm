@@ -1,0 +1,26 @@
+# Dữ liệu — tải lại từ Roboflow Universe, xem README mục 8
+train/
+valid/
+test/
+*.zip
+
+# Sản phẩm sinh ra khi chạy
+runs/
+_analysis/testwork/
+*.pt
+*.onnx
+*.engine
+*.cache
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
